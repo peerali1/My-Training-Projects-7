@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    background-color: #674BB1;
+}
+
+section {
+    height: 100vh;
+    background-image: url(./images/bg-desktop.svg);
+    background-size: contain;
+}
+
+.logo-imgg>img {
+    width: 200px;
+    margin: 50px;
+}
+
+.con-img-section {
+    display: flex;
+}
+
+.con-imgg-section {
+    width: 800px;
+    margin-left: 50px;
+    margin-top: 25px;
+}
+
+.side-contant>h1 {
+    /* font-weight: ; */
+    font-size: 40px;
+    padding-left: 100px;
+    padding-top: 50px;
+    color: white;
+    max-width: 450px;
+}
+
+.side-contant>p {
+    font-size: 17px;
+    line-height: 28px;
+    padding-left: 100px;
+    max-width: 500px;
+    color: white;
+}
+
+.side-contant>button {
+    font-size: 18px;
+    margin-left: 100px;
+    margin-top: 20px;
+    padding: 20px 60px;
+    border-radius: 50px;
+    border: none;
+    color: #674BB1;
+    background-color: #fff;
+}
+
+.contactessssssss {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.v>i {
+    margin: 10px;
+    font-size: 25px;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 8px;
+    color: white;
+    height: 27px;
+}
+
+/* 
+@media
+@media
+@media
+@media
+@media
+@media
+@media
+@media
+@media */
+
+@media(max-width:1111px) {
+    section {
+        height: max-content;
+        background-image: url(./images/bg-mobile.svg);
+    }
+
+    .logo-imgg>img {
+        width: 150px;
+    }
+
+    .con-imgg-section {
+        width: 80%;
+    }
+
+    .con-img-section {
+        flex-direction: column;
+    }
+
+    .side-contant {
+        margin-inline: auto;
+    }
+
+    .side-contant>h1 {
+        max-width: 900px;
+        font-size: 30px;
+    }
+
+    .side-contant>p {
+        max-width: 900px;
+    }
+
+    .side-contant>button {
+        padding: 18px 80px;
+        /* margin-inline: auto; */
+    }
+
+    .v {
+        margin-top: 18px;
+        margin-right: 18%;
+    }
+}
+
+@media (max-width:900px) {
+    .side-contant>h1 {
+        /* max-width: 900px; */
+        /* margin: 0; */
+        margin-left: -50px;
+    }
+
+    .side-contant>p {
+        /* max-width: 900px; */
+        margin-left: -50px;
+        /* margin: 0; */
+    }
+}
